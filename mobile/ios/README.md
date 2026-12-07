@@ -1,0 +1,1 @@
+Le SDK Flutter n’était pas disponible dans l’environnement de génération : le projet Xcode n’a donc pas été généré. Depuis `mobile/`, installez Flutter puis exécutez `flutter create --platforms android,ios .` sur macOS avec Xcode pour créer/configurer iOS.
